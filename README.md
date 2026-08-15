@@ -4,6 +4,8 @@ A Svelte app for planning Escape from Tarkov battlepass reward claims and tracki
 document costs. It can generate the lowest-cost route that unlocks every page and store multiple
 named simulation states in the browser.
 
+Live site: https://winjwinj.github.io/tarkov-battlepass-simulator/
+
 ## Run locally
 
 ```sh

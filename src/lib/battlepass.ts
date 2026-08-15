@@ -1,59 +1,61 @@
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
 export const documentTypes = [
   {
     id: 'financial',
     name: 'Financial',
     shortName: 'FIN',
     color: '#d6b968',
-    image: '/documents/financial.webp',
+    image: assetUrl('documents/financial.webp'),
   },
   {
     id: 'pmcPersonnel',
     name: 'PMC Personnel',
     shortName: 'PMC',
     color: '#9a8772',
-    image: '/documents/pmc-personnel.webp',
+    image: assetUrl('documents/pmc-personnel.webp'),
   },
   {
     id: 'project',
     name: 'Project',
     shortName: 'PRJ',
     color: '#91a97e',
-    image: '/documents/project.webp',
+    image: assetUrl('documents/project.webp'),
   },
   {
     id: 'blueprintsTechnical',
     name: 'Blueprints & Technical',
     shortName: 'B&T',
     color: '#739a9d',
-    image: '/documents/blueprints-technical.webp',
+    image: assetUrl('documents/blueprints-technical.webp'),
   },
   {
     id: 'test',
     name: 'Test',
     shortName: 'TST',
     color: '#a78d73',
-    image: '/documents/test.webp',
+    image: assetUrl('documents/test.webp'),
   },
   {
     id: 'user',
     name: 'User',
     shortName: 'USR',
     color: '#b0a78c',
-    image: '/documents/user.webp',
+    image: assetUrl('documents/user.webp'),
   },
   {
     id: 'medical',
     name: 'Medical',
     shortName: 'MED',
     color: '#9c7b78',
-    image: '/documents/medical.webp',
+    image: assetUrl('documents/medical.webp'),
   },
   {
     id: 'technical',
     name: 'Technical',
     shortName: 'TEC',
     color: '#778e91',
-    image: '/documents/technical.webp',
+    image: assetUrl('documents/technical.webp'),
   },
 ] as const
 
@@ -87,7 +89,7 @@ function reward(
   image: string,
   costs: DocumentCosts,
 ): RewardSeed {
-  return { name, category, code, image: `/rewards/${image}.webp`, costs }
+  return { name, category, code, image: assetUrl(`rewards/${image}.webp`), costs }
 }
 
 const rewardPages: RewardSeed[][] = [
